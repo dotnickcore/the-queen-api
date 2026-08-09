@@ -1,0 +1,91 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Pyenv
+.python-version
+
+# pipenv
+# According to pypa/pipenv#598, it is recommend to include Pipfile.lock in version control.
+# However, if you do not want to track it, uncomment the next line:
+#Pipfile.lock
+
+# poetry
+# Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+# poetry.lock
+
+# pdm
+# Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+# pdm.lock
+.pdm-plugins/
+
+# UV (Fast Python package installer & manager)
+.uv/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# FastAPI / Project environment variables and secrets
+.env.*
+!.env.example
+.secrets
+*.local
+
+# Testing and coverage
+.cache
+.pytest_cache/
+.htmlcov/
+.tox/
+.nosenv/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+htmlcov/
+.htmlcov/
+
+# Log files
+*.log
+log/
+logs/
+
+# Databases (SQLite, etc.)
+*.sqlite3
+*.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
